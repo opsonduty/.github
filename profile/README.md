@@ -17,7 +17,7 @@ A senior sysadmin on call for every Linux box. Run one command on a misbehaving 
 - Tested against servers that break themselves on Ubuntu, Debian, AlmaLinux and Rocky, plus a blind holdout set.
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/opsonduty/onduty/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/opsonduty/onduty/main/install.sh | sudo sh
 sudo onduty diagnose
 ```
 
