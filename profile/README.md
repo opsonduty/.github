@@ -9,8 +9,8 @@
 - One static binary. No agents, no Prometheus, no Kubernetes required.
 - Read-only. It looks, it never touches.
 - Every finding cites the command or log line behind it.
-- AI summary is optional. Secrets are masked first; `--offline` sends nothing anywhere.
-- Tested against servers that break themselves on Ubuntu, Debian, AlmaLinux and Rocky, plus a blind holdout set.
+- AI summary is optional, with any model: Claude, any OpenAI-compatible API, or a local one on Ollama. Secrets are masked first; `--offline` sends nothing anywhere.
+- Tested against 39 servers that break themselves on Ubuntu, Debian, AlmaLinux and Rocky, plus blind holdout sets whose misses are published.
 
 ```sh
 curl -fsSL https://raw.githubusercontent.com/opsonduty/onduty/main/install.sh | sudo sh
