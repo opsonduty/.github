@@ -22,7 +22,3 @@ sudo onduty diagnose
 ```
 
 **[Website](https://opsonduty.github.io)** · **[Examples](https://opsonduty.github.io/#examples)** · **[Contributing](https://github.com/opsonduty/onduty/blob/main/CONTRIBUTING.md)**
-
-### Want a human on call too?
-
-onduty is free and always will be. Ops on Duty pairs it with a senior Linux and cloud engineer who is on call for your servers: nights, weekends and holidays. [Get in touch](mailto:ricardo@martins.id?subject=Ops%20on%20Duty).
