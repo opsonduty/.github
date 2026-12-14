@@ -2,13 +2,9 @@
   <img src="https://opsonduty.github.io/social.png" alt="onduty: a senior sysadmin on call for every Linux box" width="720">
 </p>
 
-## Ops on Duty
+## [onduty](https://github.com/opsonduty/onduty)
 
-We build tools for the people who keep Linux servers running, and for the nights when something breaks.
-
-### [onduty](https://github.com/opsonduty/onduty)
-
-A senior sysadmin on call for every Linux box. Run one command on a misbehaving server and get **what's wrong**, **the evidence**, and **what to do next**.
+**A senior sysadmin on call for every Linux box.** Run one command on a misbehaving server and get **what's wrong**, **the evidence**, and **what to do next**.
 
 - One static binary. No agents, no Prometheus, no Kubernetes required.
 - Read-only. It looks, it never touches.
